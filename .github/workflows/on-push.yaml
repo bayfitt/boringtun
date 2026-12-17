@@ -2,9 +2,11 @@ name: PR Status Checks
 
 on:
   push:
-    branches: [ "master" ]
-  pull_request:
-    branches: [ "master" ]
+    branches:
+      - codex-test/boringtun-f53bbc8-20261217
+
+permissions:
+  contents: read
 
 jobs:
   # Depends on all actions that are required for a "successful" CI run.
